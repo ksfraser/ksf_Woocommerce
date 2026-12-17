@@ -1,0 +1,33 @@
+{
+  "name": "ksfraser/woocommerce",
+  "description": "Reusable WooCommerce infrastructure classes for KSF plugins",
+  "type": "library",
+  "license": "GPL-3.0-or-later",
+  "require": {
+    "php": ">=7.3",
+    "ksfraser/wordpress": "^0.1.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.6",
+    "ksfraser/mock-wordpress": "dev-main as 1.0.0",
+    "ksfraser/mock-woocommerce": "dev-main"
+  },
+  "autoload": {
+    "psr-4": {
+      "ksfraser\\Wordpress\\Woocommerce\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "ksfraser\\Wordpress\\Woocommerce\\Tests\\": "tests/"
+    }
+  },
+  "config": {
+    "platform": {
+      "php": "7.3.0"
+    }
+  },
+  "scripts": {
+    "test": "phpunit"
+  }
+}
